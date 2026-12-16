@@ -1,0 +1,8 @@
+packages: .
+
+-- postgresql-simple-0.7.0.1 doesn't yet declare support for GHC 9.14
+-- TODO: remove once a Hackage revision / new release relaxes these bounds
+if impl(ghc >= 9.14)
+  allow-newer: postgresql-simple:base
+             , postgresql-simple:template-haskell
+             , postgresql-simple:containers

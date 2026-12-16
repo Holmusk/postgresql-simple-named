@@ -3,6 +3,10 @@
 `postgresql-simple-named` uses [PVP Versioning][1].
 The changelog is available [on GitHub][2].
 
+## 0.0.6.1 - Dec 16, 2026
+
+* Add support for GHC 9.14
+
 ## 0.0.6.0 - Aug 20, 2025
 
 * Add support for GHC 9.12
